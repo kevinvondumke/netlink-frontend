@@ -99,7 +99,7 @@ export function usePosts() {
             visibility: createPostData.visibility,
             specificFollowers: createPostData.specificFollowers,
             location: createPostData.location,
-            imageUrl: createPostData.imageUrl,
+            imageUrl: createPostData.imageUrl || null,
             hideLikes: createPostData.hideLikes,
             disableComments: createPostData.disableComments,
             mentions: createPostData.mentions,
